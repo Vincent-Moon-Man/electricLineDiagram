@@ -1,3 +1,0 @@
-/home/moonar/Documents/C_Programming/electronlines/build/CMakeFiles/main.dir
-/home/moonar/Documents/C_Programming/electronlines/build/CMakeFiles/edit_cache.dir
-/home/moonar/Documents/C_Programming/electronlines/build/CMakeFiles/rebuild_cache.dir
